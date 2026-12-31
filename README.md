@@ -1,16 +1,13 @@
-## Hi there 👋
+Matin
+Embedded systems and electronic product design
 
-<!--
-**the-Redgrape/the-redgrape** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design printed circuit boards and develop firmware under the name Electrolyte. My work includes schematic design, PCB layout, microcontroller programming, and prototype testing.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also diagnose and repair appliance control boards. When a replacement is unavailable, I reverse-engineer the original circuit and design a new controller around the appliance's existing sensors, motors, and other components.
+Selected projects
+Arduino Nano Ice Maker Controller
+A C++ state machine coordinates water filling, freezing, and ice release. Non-blocking timers let the controller monitor sensors throughout the cycle. The firmware shuts off the outputs if the water supply fails, the ice bin fills, or the ice cradle fails to rotate in time.
+Repair Logbook
+An offline application for appliance repair shops on Android and Windows. Technicians can scan a barcode to retrieve a job, record parts used, and review repair history. The interface is available in English and Persian.
+Contact
+For technical inquiries and project collaboration, email yousefian.matin@gmail.com.
